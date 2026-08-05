@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="WindowsDecommissionAssistant.CLI/WindowsDecommissionAssistant.CLI.csproj" />
+    <Project Path="WindowsDecommissionAssistant.Core/WindowsDecommissionAssistant.Core.csproj" />
+    <Project Path="WindowsDecommissionAssistant.GUI/WindowsDecommissionAssistant.GUI.csproj" />
+    <Project Path="WindowsDecommissionAssistant.Infrastructure/WindowsDecommissionAssistant.Infrastructure.csproj" />
+    <Project Path="WindowsDecommissionAssistant.Modules/WindowsDecommissionAssistant.Modules.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="WindowsDecommissionAssistant.Tests/WindowsDecommissionAssistant.Tests.csproj" />
+  </Folder>
+</Solution>

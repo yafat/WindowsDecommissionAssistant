@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WindowsDecommissionAssistant.Core\WindowsDecommissionAssistant.Core.csproj" />
+    <ProjectReference Include="..\WindowsDecommissionAssistant.Infrastructure\WindowsDecommissionAssistant.Infrastructure.csproj" />
+    <ProjectReference Include="..\WindowsDecommissionAssistant.Modules\WindowsDecommissionAssistant.Modules.csproj" />
+  </ItemGroup>
+
+</Project>
